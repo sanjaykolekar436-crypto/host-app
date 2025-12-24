@@ -1,0 +1,18 @@
+/* Task list styles */
+.task-page h2 {
+	margin-bottom: 1rem;
+}
+
+.task-page .table {
+	background: #fff;
+}
+
+.task-page .btn-outline-primary,
+.task-page .btn-outline-secondary {
+	padding: 0.25rem 0.5rem;
+}
+
+@media (max-width: 576px) {
+	.task-page h2 { font-size: 1.25rem; }
+}
+

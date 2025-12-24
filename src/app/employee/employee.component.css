@@ -1,0 +1,21 @@
+/* Employee list styles */
+.employee-page h2 {
+	margin-bottom: 1rem;
+}
+
+.employee-page .table {
+	background: #fff;
+}
+
+.employee-page .btn-outline-primary {
+	padding: 0.25rem 0.5rem;
+}
+
+.employee-page .btn-outline-secondary {
+	padding: 0.25rem 0.5rem;
+}
+
+@media (max-width: 576px) {
+	.employee-page h2 { font-size: 1.25rem; }
+}
+
